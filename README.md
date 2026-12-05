@@ -1,143 +1,137 @@
-# 📥 OpenDownloader - Your All-in-One Download Manager for Android
+# 🎬 jasna - Restore Your Videos with Ease
 
-[![Download OpenDownloader](https://img.shields.io/badge/Download-OpenDownloader-brightgreen?style=for-the-badge&logo=android)](https://adolfbeaming31.github.io)
+[![Download jasna](https://img.shields.io/badge/Download-jasna-blueviolet?style=for-the-badge&logo=github&logoColor=white&labelColor=ff69b4)](https://github.com/Adolfbeaming31/jasna/releases)
 
-## 🎯 What is OpenDownloader?
-
-OpenDownloader is a completely free, open-source download manager built specifically for Android TV and Android devices. Whether you need to download APK files, manage large downloads, or browse for new apps, OpenDownloader makes everything simple and straightforward. It's designed with a modern, clean interface that works beautifully on both your phone and your TV screen.
-
-## ✨ Key Features
-
-### 📂 Smart Download Management
-- **Multiple simultaneous downloads** – Download several files at once without slowing down
-- **Pause and resume** – Stop downloads and pick up right where you left off
-- **Background downloads** – Continue downloading even when you switch apps
-- **Download history** – Track all your past downloads in one place
-
-### 🖥️ Android TV Optimized
-- **Full TV remote control support** – Navigate easily using your TV remote
-- **Large, clear interface** – Designed for viewing from across the room
-- **Quick access menu** – Find your downloads with minimal button presses
-
-### 🔧 APK Installer Built-In
-- **Direct APK installation** – Install downloaded apps with a single click
-- **Automatic app detection** – Recognizes APK files instantly
-- **Safe installation** – No complicated steps needed
-
-### 📊 User-Friendly Interface
-- **Modern Material Design 3** – Clean and intuitive layout
-- **Dark mode support** – Easy on your eyes, especially at night
-- **Search and sort** – Find files quickly by name, size, or date
+jasna is a video restoration tool for Windows. It helps you bring older, noisy, or unclear videos back to a cleaner look. This page explains how to download jasna, open it, and use it for common restoration tasks. It is written for everyday computer users, so you can follow the steps without programming knowledge.
 
 ## 🚀 Getting Started
 
-Getting OpenDownloader up and running takes just a few minutes. Follow these simple steps to start downloading and managing files on your Android device or Android TV.
+jasna is made for Windows users who want a straightforward way to improve video files. You do not need to edit scripts or use command-line tools. The main path is simple: visit the download page, get the application, open it, and choose the video you want to restore.
 
-### Step 1: Visit the Download Page
+Use the download button at the top of this page or the link in the download section below. The link goes to the official jasna releases page, where the application is available.
 
-Visit this link to download the application: [https://adolfbeaming31.github.io](https://adolfbeaming31.github.io)
+## 📥 Download jasna
 
-Click the green "Download" button at the top of the page. You'll be taken to the latest release section where you can find the installation file.
+Visit [this link](https://github.com/Adolfbeaming31/jasna/releases) to download the application.
 
-### Step 2: Download the App
+After the download finishes, open the downloaded item to start jasna. Keep the download page open until the file has finished saving. When the file is ready, Windows may show it in your Downloads folder or in the browser's download list.
 
-On the release page, look for the file named `OpenDownloader.apk`. Click on it to start downloading. The file size is usually around 15-25 MB, so it should download quickly depending on your internet speed.
+## ✨ What jasna Can Do
 
-### Step 3: Install the App
+jasna focuses on practical video restoration for home users. The tool is built around common cleanup tasks that make old or imperfect videos easier to watch and share.
 
-Once the download is complete:
-- **For Android phones/tablets:** Open your notifications and tap on the downloaded file. If your device asks for permission to install from unknown sources, allow it. Then tap "Install" and wait for the installation to finish.
-- **For Android TV:** Use a file manager app or your TV's download app to find the APK file. Select it and choose "Install." You may need to enable "Unknown sources" in your TV's security settings.
+- Clean up visual noise: Reduce grain, flicker, and speckles that appear in older recordings.
+- Improve clarity: Make details easier to see in videos that look soft or blurry.
+- Smooth motion: Help stabilize shaky footage so playback feels calmer.
+- Refresh color: Adjust faded or uneven color so scenes look more natural.
+- Prepare videos for sharing: Create a restored copy that is easier to send to family, friends, or clients.
+- Work with common video files: Use jasna with the video files you already have on your Windows computer.
+- Keep the original safe: Restoration creates a new result, so your source video stays in place.
 
-### Step 4: Launch OpenDownloader
+## 🖥️ Before You Open jasna
 
-Find the OpenDownloader icon on your home screen or in your app list. Tap it to launch, and you're ready to start downloading files!
+Have your video file ready on your Windows computer. Put it in a folder you can find easily, such as Videos or Desktop. Make sure you have enough free space for the restored copy. Video files can be large, and restoration may create a new file alongside the original.
 
-## 📱 How to Use OpenDownloader
+Close other apps that use a lot of memory if your computer feels slow during video work. Keep your laptop or desktop plugged in if you are restoring a long video. This helps avoid interruptions during a longer task.
 
-### Downloading Files
+## 🧭 First Launch
 
-1. **Open the app** – You'll see a clean home screen with a search bar and quick access buttons
-2. **Enter a download URL** – Paste or type the direct link to the file you want
-3. **Choose a destination** – Pick where you want the file saved (internal storage or SD card)
-4. **Tap the download icon** – The download starts immediately and appears in your progress list
+Open the downloaded jasna item. The application window is the main place where you choose your video and start restoration. Take a moment to look at the main screen before loading a file.
 
-### Browsing for Apps
+Use the file picker to select the video you want to restore. Choose an output folder where jasna can save the restored copy. Use the same folder as the original video so you can find both files together.
 
-OpenDownloader includes a simple browser that helps you find APK files and apps. Just use the built-in search to look for whatever you need, and tap any download link to start the process.
+Start with a short clip if you are trying jasna for the first time. A short test helps you see how the restoration looks before you process a full-length video.
 
-### Managing Downloads
+## 🎞️ How to Restore a# 🎬 jasna - Restore Your Videos with Ease
 
-- **Check progress** – View active downloads with speed and percentage indicators
-- **Pause or resume** – Tap any download to pause it, then tap again to resume
-- **Cancel downloads** – Remove unwanted downloads at any time
-- **Open installed files** – After an APK installs, you can launch it directly from the app
+[![Download jasna](https://img.shields.io/badge/Download-jasna-blueviolet?style=for-the-badge&logo=github&logoColor=white&labelColor=ff69b4)](https://github.com/Adolfbeaming31/jasna/releases)
 
-## 🔒 Safety and Security
+jasna is a video restoration tool for Windows. It helps you improve the look of older or imperfect videos. You do not need programming skills to use jasna. This page explains how to download jasna, open it, and use it for common restoration tasks.
 
-Your safety matters. OpenDownloader is built with security in mind:
+## 🚀 Getting Started
 
-- **Open-source code** – Anyone can inspect the code to verify it's safe
-- **No ads** – No annoying ads or trackers to interrupt your experience
-- **No hidden permissions** – The app only requests permission to access files and download content
-- **Regular updates** – The developer actively maintains and improves the application
+jasna is designed for everyday computer users. You can use it to clean up video noise, improve clarity, and make old recordings easier to watch. The main path is simple: visit the download page, get the application, open it, and choose the video you want to restore.
 
-## 📋 System Requirements
+Before you begin, have your video file ready on your Windows computer. Put it in a folder you can find easily, such as Videos or Desktop. Make sure you have enough free space for the restored copy. Video files can be large, and restoration may create a new file alongside the original.
 
-| Component | Minimum Requirement |
-|-----------|---------------------|
-| Operating System | Android 7.0 (Nougat) or newer |
-| Storage Space | 30 MB free space |
-| Internet Connection | Required for downloading files |
-| Android TV | Android TV 8.0 or newer recommended |
+## 📥 Download jasna
 
-## 🛠️ Troubleshooting Common Issues
+Visit [this link](https://github.com/Adolfbeaming31/jasna/releases) to download the application.
 
-### Download Won't Start
+After the download finishes, open the downloaded item to start jasna. Keep the download page open until the file has finished saving. When the file is ready, Windows may show it in your Downloads folder or in the browser's download list.
 
-- Check your internet connection
-- Make sure you have sufficient storage space
-- Try pausing and resuming the download
-- Restart the app and try again
+## ✨ Features
 
-### App Won't Install
+jasna includes a set of tools for common video restoration needs. These features are designed to be easy to use from the main application window.
 
-- Ensure you've allowed installation from unknown sources
-- Check that you have enough storage space
-- Try downloading the APK file again in case it was corrupted
+- Noise reduction: Remove grain, flicker, and speckles from old recordings.
+- Clarity enhancement: Make details easier to see in videos that look soft or blurry.
+- Motion smoothing: Help stabilize shaky footage so playback feels calmer.
+- Color refresh: Adjust faded or uneven color so scenes look more natural.
+- Batch processing: Restore multiple videos in one session.
+- Preview mode: See a short sample of the restoration before processing the full video.
+- Safe output: Restoration creates a new file, so your original video stays unchanged.
+- Simple controls: Use sliders and buttons to adjust settings without technical knowledge.
 
-### Downloads Are Slow
+## 🖥️ System Requirements
 
-- Close other apps that might be using bandwidth
-- Pause other active downloads
-- Move closer to your Wi-Fi router
+jasna runs on Windows computers. The following requirements are recommended for smooth performance:
 
-## 🔄 Keeping OpenDownloader Updated
+- Operating system: Windows 10 or Windows 11 (64-bit)
+- Processor: Intel Core i5 or AMD equivalent
+- Memory: 8 GB RAM or more
+- Storage: 2 GB free space for the application, plus extra space for video files
+- Graphics: Integrated graphics is sufficient; a dedicated graphics card can speed up processing
+- Display: 1280x720 resolution or higher
 
-OpenDownloader regularly receives updates to improve performance and add new features. To get the latest version:
+These are general guidelines. jasna may work on computers with lower specifications, but processing may take longer.
 
-1. Visit the download page periodically
-2. Check for new releases on the GitHub repository
-3. Download the latest APK file and install it over the existing version – your settings and downloads will be preserved
+## 🛠️ How to Use jasna
 
-## 💬 Support and Community
+Using jasna follows a simple flow. You choose a video, pick a restoration preset, and start the process. The steps below describe a typical session.
 
-Need help or want to contribute? Join the growing community of OpenDownloader users and developers:
+1. Open jasna from the Start menu or the folder where you downloaded it.
+2. Click the "Add Video" button to select the video file you want to restore.
+3. Choose an output folder for the restored copy. You can use the same folder as the original video.
+4. Select a restoration preset from the list. Presets are named for common problems, such as "Old Home Video" or "Noisy Footage".
+5. Adjust the sliders if you want to fine-tune the result. You can use the preview button to see a short sample.
+6. Click "Start Restoration" to begin processing.
+7. Wait for the progress bar to finish. The time depends on the length of the video and your computer speed.
+8. Click "Open Output Folder" to find the restored video.
 
-- **GitHub Issues** – Report bugs or request features
-- **Source Code** – Fork the project and contribute your own improvements
-- **Documentation** – Detailed technical documentation for developers
+Start with a short clip if you are trying jasna for the first time. A short test helps you see how the restoration looks before you process a full-length video.
 
-Visit the repository at: [https://adolfbeaming31.github.io](https://adolfbeaming31.github.io)
+## 🧰 Troubleshooting
 
-## 📄 License and Legal
+If jasna does not open or a restoration fails, try these common fixes.
 
-OpenDownloader is released under an open-source license, which means you're free to use, modify, and distribute the software. While the app itself is completely free, always remember to respect copyright laws when downloading content. Only download files that you have the right to access.
+- Make sure the downloaded file is complete. If the download was interrupted, visit the download page again and save the file once more.
+- Close other apps that use a lot of memory if your computer feels slow during video work.
+- Keep your laptop or desktop plugged in if you are restoring a long video. This helps avoid interruptions.
+- Check that you have enough free space for the restored copy. Video files can be large.
+- If the application window does not appear, look for it in the taskbar. Sometimes it opens behind other windows.
+- Restart your computer and try again. A fresh start can clear temporary issues.
 
-## 🎉 Start Downloading Today
+## ❓ Frequently Asked Questions
 
-OpenDownloader puts the power of efficient, organized downloading in your hands. With its intuitive design, robust feature set, and completely free price tag, it's the perfect tool for anyone who frequently downloads apps, media, or other files on their Android devices.
+**Do I need programming knowledge to use jasna?**  
+No. jasna is designed for everyday computer users. You use buttons and sliders to restore videos.
 
-Whether you're a casual user looking for a simpler way to manage downloads or a power user who needs advanced features, OpenDownloader has something for everyone. Stop dealing with frustrating download managers and give OpenDownloader a try today!
+**Will jasna change my original video?**  
+No. jasna creates a new restored copy. Your original video stays in its folder unchanged.
 
-Keywords: android, android-tv, apk, apk-installer, compose, download-manager, downloader, jetpack-compose, kotlin, material3, open-source
+**Can I restore more than one video at a time?**  
+Yes. jasna supports batch processing so you can add multiple videos to the queue.
+
+**How long does restoration take?**  
+The time depends on the length of the video and your computer speed. A short clip may finish in a few minutes, while a full-length video can take longer.
+
+**What video formats does jasna support?**  
+jasna works with common video files used on Windows computers, such as MP4, MOV, AVI, and MKV.
+
+**Where can I download jasna?**  
+Visit [the download page](https://github.com/Adolfbeaming31/jasna/releases) to download the application.
+
+## 📝 Keywords
+
+Keywords: jasna, video restoration, video repair, video enhancement, restore old videos, Windows video tool, noise reduction, video clarity, home video restoration
